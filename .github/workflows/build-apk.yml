@@ -55,26 +55,15 @@ jobs:
 
       # compileSdk is 37 with minorApiLevel = 1 (build-logic/src/main/kotlin/OpenCodePlugins.kt),
       # so the platform package is android-37.1, not android-37.0.
-      - name: Install SDK platform 37.1 and build-tools
+      # Same install as ci.yml: android-37.0 + build-tools 37.0.0. AGP resolves the
+      # compileSdk 37.1 platform itself (auto-download with accepted licenses).
+      - name: Install the SDK platform and build tools
         run: |
           set -euo pipefail
-          sdkmanager --list > "$RUNNER_TEMP/sdk.txt" 2>&1 || true
-          CHANNEL=""
-          if ! grep -q 'platforms;android-37\.1' "$RUNNER_TEMP/sdk.txt"; then
-            echo "android-37.1 is not on the stable channel; looking in the canary channel"
-            sdkmanager --list --channel=3 > "$RUNNER_TEMP/sdk-canary.txt" 2>&1 || true
-            cat "$RUNNER_TEMP/sdk-canary.txt" >> "$RUNNER_TEMP/sdk.txt"
-            CHANNEL="--channel=3"
-          fi
-          grep -E 'platforms;android-37|build-tools;37' "$RUNNER_TEMP/sdk.txt" || true
-          if grep -q 'platforms;android-37\.1' "$RUNNER_TEMP/sdk.txt"; then
-            yes | sdkmanager $CHANNEL 'platforms;android-37.1'
-          else
-            echo "::warning::platforms;android-37.1 is not offered by this sdkmanager; trying android-37.0 (the build may stop at compileSdk 37.1)"
-            yes | sdkmanager $CHANNEL 'platforms;android-37.0'
-          fi
-          yes | sdkmanager 'build-tools;37.0.0'
           yes | sdkmanager --licenses > /dev/null || true
+          yes | sdkmanager 'platforms;android-37.0' 'build-tools;37.0.0' > /dev/null
+          yes | sdkmanager 'platforms;android-37.1' > /dev/null || \
+            echo "::warning::platforms;android-37.1 could not be installed by sdkmanager; relying on AGP auto-download"
 
       # proot is what runs the rootfs without root. Android 10+ may not execve a file in the app's
       # data directory, so proot ships as a native library (libproot.so) in jniLibs instead.
