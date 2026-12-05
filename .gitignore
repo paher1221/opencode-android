@@ -1,0 +1,29 @@
+# Gradle / build outputs
+.gradle/
+build/
+**/build/
+.kotlin/
+captures/
+*.apk
+*.aab
+*.ap_
+*.dex
+# Local config and secrets
+local.properties
+*.keystore
+*.jks
+google-services.json
+secrets.properties
+.env*
+# IDE
+.idea/
+*.iml
+.vscode/
+.DS_Store
+.externalNativeBuild/
+.cxx/
+__pycache__/
+
+# The workspace payload is built, not committed (~270 MB).
+/workspace/src/main/assets/workspace/rootfs.tar.gz
+/workspace/src/main/jniLibs/arm64-v8a/*.so

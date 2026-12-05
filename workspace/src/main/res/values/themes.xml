@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- The app's theme is defined in :app, which a library manifest cannot reference at link
+         time. This one only covers the window before Compose draws. -->
+    <style name="Theme.OpenCode.Workspace" parent="android:Theme.Material.NoActionBar">
+        <item name="android:windowBackground">@android:color/black</item>
+    </style>
+</resources>

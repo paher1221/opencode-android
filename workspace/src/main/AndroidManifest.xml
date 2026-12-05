@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <uses-permission android:name="android.permission.INTERNET" />
+
+    <application>
+        <!-- The proot terminal: a shell inside the bundled rootfs, opened from the connection
+             screen. Not exported: only the app starts it. -->
+        <activity
+            android:name=".WorkspaceActivity"
+            android:exported="false"
+            android:configChanges="screenSize|smallestScreenSize|screenLayout|orientation|uiMode|keyboardHidden"
+            android:label="@string/workspace_title"
+            android:theme="@style/Theme.OpenCode.Workspace"
+            android:windowSoftInputMode="adjustResize" />
+    </application>
+</manifest>

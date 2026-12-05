@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="workspace_title">Local terminal</string>
+    <string name="workspace_preparing">Preparing the Linux workspace…</string>
+    <string name="workspace_failed">The workspace could not start: %1$s</string>
+    <string name="workspace_command_hint">Command</string>
+    <string name="workspace_run">Run</string>
+    <string name="workspace_stop">Stop</string>
+    <string name="workspace_restart">Restart</string>
+    <string name="workspace_opencode_running">OpenCode is running at %1$s</string>
+</resources>
