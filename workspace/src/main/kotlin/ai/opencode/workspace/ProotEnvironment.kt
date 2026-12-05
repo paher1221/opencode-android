@@ -118,15 +118,20 @@ class ProotEnvironment(private val context: Context) {
         }
     }
 
-    /** The npm tarball unpacks to `package/bin/opencode`; move it to where the app expects it. */
+    /**
+     * The release tarball unpacks to `opencode` at its root (the npm one to `package/bin/opencode`);
+     * move the binary to where the app expects it.
+     */
     private fun installOpencode(archive: File) {
         val staging = File(baseDir, "opencode-pkg")
         try {
             staging.deleteRecursively()
             staging.mkdirs()
             extractTo(archive, staging)
-            val binary = File(staging, "package/bin/opencode")
-            if (!binary.isFile) throw WorkspaceException("OpenCode's archive had no package/bin/opencode.")
+            val binary = sequenceOf("package/bin/opencode", "opencode")
+                .map { File(staging, it) }
+                .firstOrNull { it.isFile }
+                ?: throw WorkspaceException("OpenCode's archive had no opencode binary.")
             val target = guestOpencode
             target.parentFile?.mkdirs()
             if (!binary.renameTo(target)) {
@@ -245,6 +250,7 @@ class ProotEnvironment(private val context: Context) {
         // Some Android kernels refuse the seccomp acceleration proot tries first.
         "PROOT_NO_SECCOMP" to "1",
         "LD_LIBRARY_PATH" to nativeLibraryDir.absolutePath,
+        "OPENCODE_SERVER_PASSWORD" to LOCAL_SERVER_PASSWORD,
     )
 
     /**
@@ -324,10 +330,21 @@ class ProotEnvironment(private val context: Context) {
         const val ROOTFS_URL =
             "https://cdimage.ubuntu.com/ubuntu-base/releases/24.04/release/ubuntu-base-24.04.3-base-arm64.tar.gz"
 
-        /** The guest's OpenCode, fetched from npm at install time. */
-        const val OPENCODE_VERSION = "1.19.6"
+        /**
+         * The guest's OpenCode, the V2 server from the GitHub release at install time. The app
+         * speaks the V2 contract (`/api/info` with `version`, `pid` and `urls`), which the npm
+         * 1.x line never implemented — its `/api/info` is the web app's HTML.
+         */
+        const val OPENCODE_VERSION = "2.4.5"
         const val OPENCODE_URL =
-            "https://registry.npmjs.org/opencode-linux-arm64/-/opencode-linux-arm64-$OPENCODE_VERSION.tgz"
+            "https://github.com/anomalyco/opencode/releases/download/v$OPENCODE_VERSION/opencode-linux-arm64.tar.gz"
+
+        /**
+         * The guest server's password. A V2 server requires authentication even on loopback, so
+         * `opencode serve` starts with this fixed value (OPENCODE_SERVER_PASSWORD) and the app
+         * connects with it as it would with any password-protected server.
+         */
+        const val LOCAL_SERVER_PASSWORD = "opencode-local-workspace"
 
         /** Bump when [ROOTFS_URL] or [OPENCODE_URL] changes; re-downloads without touching code. */
         const val expectedVersion = "ubuntu-base-24.04.3-arm64/opencode-$OPENCODE_VERSION"

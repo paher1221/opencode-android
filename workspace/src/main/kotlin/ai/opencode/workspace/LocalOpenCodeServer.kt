@@ -38,7 +38,7 @@ class LocalOpenCodeServer(private val environment: ProotEnvironment) {
         val saved = readState() ?: return@withContext null
         if (!answers(saved.first)) return@withContext null
         port = saved.first
-        OpenCodeServer(url = baseURL(saved.first), username = USERNAME, password = "")
+        OpenCodeServer(url = baseURL(saved.first), username = USERNAME, password = ProotEnvironment.LOCAL_SERVER_PASSWORD)
     }
 
     /**
@@ -50,7 +50,7 @@ class LocalOpenCodeServer(private val environment: ProotEnvironment) {
         if (!environment.guestOpencode.isFile) {
             throw WorkspaceException(
                 "opencode is not installed in the Linux system (expected /usr/local/bin/opencode). " +
-                    "Rebuild the rootfs with scripts/pack-workspace-assets.sh.",
+                    "Restart the workspace to download it again.",
             )
         }
         environment.killLeftovers()
@@ -73,7 +73,7 @@ class LocalOpenCodeServer(private val environment: ProotEnvironment) {
         drain(started)
         awaitInfo(chosen, started)
         AppLog.app.notice { "workspace: opencode serve answered on port $chosen" }
-        OpenCodeServer(url = baseURL(chosen), username = USERNAME, password = "")
+        OpenCodeServer(url = baseURL(chosen), username = USERNAME, password = ProotEnvironment.LOCAL_SERVER_PASSWORD)
     }
 
     fun stop() {
@@ -116,7 +116,10 @@ class LocalOpenCodeServer(private val environment: ProotEnvironment) {
         throw WorkspaceException("opencode serve did not answer within ${timeoutMillis / 1000}s.\n${logTail()}")
     }
 
-    /** A plain GET on `/api/info`: the one request that needs no protocol code. */
+    /**
+     * A plain GET on `/api/info` with the guest's credentials: the one request that needs no
+     * protocol code. A V2 server answers 401 without them, even on loopback.
+     */
     private fun answers(port: Int): Boolean {
         var connection: HttpURLConnection? = null
         return try {
@@ -125,6 +128,11 @@ class LocalOpenCodeServer(private val environment: ProotEnvironment) {
                 connectTimeout = 800
                 readTimeout = 800
                 useCaches = false
+                val credentials = "$USERNAME:${ProotEnvironment.LOCAL_SERVER_PASSWORD}"
+                setRequestProperty(
+                    "Authorization",
+                    "Basic " + java.util.Base64.getEncoder().encodeToString(credentials.toByteArray(Charsets.UTF_8)),
+                )
             }
             connection.responseCode == HttpURLConnection.HTTP_OK
         } catch (_: IOException) {

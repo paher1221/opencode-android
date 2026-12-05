@@ -10,7 +10,10 @@ Nothing is shipped in the APK. On first use the app downloads and installs the s
 - **Linux system**: Ubuntu's arm64 base image (`ubuntu-base-24.04.3-base-arm64.tar.gz` from
   cdimage.ubuntu.com) — glibc, so the dynamically linked `opencode` binary runs. Unpacked with
   the system's `tar`, then patched: DNS (`resolv.conf`), `hosts`, `hostname`, temp dirs.
-- **OpenCode**: `opencode-linux-arm64` from npm, unpacked to `/usr/local/bin/opencode`.
+- **OpenCode**: the V2 server (`opencode-linux-arm64.tar.gz` from the `v2.*` GitHub releases of
+  anomalyco/opencode — the npm 1.x line only speaks the V1 contract), unpacked to
+  `/usr/local/bin/opencode`. The guest server starts with a fixed password
+  (`OPENCODE_SERVER_PASSWORD`), since a V2 server requires authentication even on loopback.
 - **proot**: `libproot.so` + `libprootloader.so` (+ `libtalloc.so`) in `jniLibs/arm64-v8a`,
   fetched by CI from the Termux apt pool.
 
@@ -22,5 +25,5 @@ Two Android details make this work:
 - **`PROOT_LOADER`.** Points at `libprootloader.so`; without it every guest binary fails with
   `Permission denied`.
 
-First launch downloads ~30 MB of system plus the ~80 MB opencode binary, then unpacks; later
+First launch downloads ~30 MB of system plus the ~130 MB opencode binary, then unpacks; later
 launches compare the `rootfs.version` marker and skip straight to starting the server.
