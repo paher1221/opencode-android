@@ -67,8 +67,9 @@ class LocalOpenCodeServer(private val environment: ProotEnvironment) {
         val started = environment.start(command)
         process = started
         stateFile.parentFile?.mkdirs()
-        val pid = runCatching { started.pid() }.getOrDefault(0L)
-        stateFile.writeText("$chosen\n$pid")
+        // java.lang.Process on Android has no pid(); the recorded pid is informational only —
+        // leftover cleanup scans /proc by command line instead (ProotEnvironment.killLeftovers).
+        stateFile.writeText("$chosen\n0")
         drain(started)
         awaitInfo(chosen, started)
         AppLog.app.notice { "workspace: opencode serve answered on port $chosen" }
