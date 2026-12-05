@@ -61,7 +61,9 @@ jobs:
         run: |
           set -euo pipefail
           yes | sdkmanager --licenses || true
-          yes | sdkmanager 'platforms;android-37.0' 'build-tools;37.0.0'
+          sdkmanager 'platforms;android-37.0' 'build-tools;37.0.0'
+          sdkmanager 'platforms;android-37.1' || \
+            echo "::warning::platforms;android-37.1 not installed by sdkmanager; relying on AGP auto-download"
 
       # proot is what runs the rootfs without root. Android 10+ may not execve a file in the app's
       # data directory, so proot ships as a native library (libproot.so) in jniLibs instead.
