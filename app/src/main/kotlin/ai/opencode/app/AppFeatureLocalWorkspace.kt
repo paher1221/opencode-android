@@ -40,7 +40,7 @@ internal fun startLocalWorkspace(state: AppFeature.State): Reduced<AppFeature.St
     )
 }
 
-internal fun localRuntimeStatus(
+internal fun AppFeature.localRuntimeStatus(
     status: WorkspaceStatus,
     state: AppFeature.State,
 ): Reduced<AppFeature.State, AppFeature.Action> = when (status) {
