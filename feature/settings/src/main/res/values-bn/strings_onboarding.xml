@@ -71,4 +71,4 @@
     <string name="settings_resonance_header_add">হেডার যোগ করুন</string>
     <string name="settings_resonance_headers_detail">সার্ভারের সামনে থাকা Cloudflare Access-এর মতো প্রক্সির জন্য প্রতিটি অনুরোধের সাথে পাঠানো হয়।</string>
     <string name="settings_resonance_pair">পেয়ার</string>
-</resources>
+    <string name="settings_resonance_local_workspace">Local OpenCode (proot)</string>\n</resources>

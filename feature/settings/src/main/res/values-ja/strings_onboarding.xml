@@ -71,4 +71,4 @@
     <string name="settings_resonance_header_add">ヘッダーを追加</string>
     <string name="settings_resonance_headers_detail">Cloudflare Accessなど、サーバーの手前にあるプロキシ用に、すべてのリクエストで送信されます。</string>
     <string name="settings_resonance_pair">ペアリング</string>
-</resources>
+    <string name="settings_resonance_local_workspace">Local OpenCode (proot)</string>\n</resources>

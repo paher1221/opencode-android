@@ -71,4 +71,4 @@
     <string name="settings_resonance_header_add">Afegeix una capçalera</string>
     <string name="settings_resonance_headers_detail">S\'envien amb cada sol·licitud per a un servidor intermediari com Cloudflare Access.</string>
     <string name="settings_resonance_pair">Aparella</string>
-</resources>
+    <string name="settings_resonance_local_workspace">Local OpenCode (proot)</string>\n</resources>

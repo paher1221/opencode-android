@@ -31,6 +31,9 @@ internal val AppFeature.resonanceRequests: Reducer<AppFeature.State, AppFeature.
         if (resonance == ResonanceFeature.Action.LandingFinished) {
             return@Reducer Reduced(state.copy(resonanceRetryArrival = null))
         }
+        if (resonance == ResonanceFeature.Action.LocalWorkspaceTapped) {
+            return@Reducer startLocalWorkspace(state)
+        }
         val delegate = resonance as? ResonanceFeature.Action.Delegate ?: return@Reducer Reduced(state)
         resonanceRequest(delegate.request, state)
     }

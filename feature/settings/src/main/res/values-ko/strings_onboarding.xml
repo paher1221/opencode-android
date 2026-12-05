@@ -71,4 +71,4 @@
     <string name="settings_resonance_header_add">헤더 추가</string>
     <string name="settings_resonance_headers_detail">Cloudflare Access 같은 서버 앞단의 프록시에 매 요청마다 전송돼요.</string>
     <string name="settings_resonance_pair">페어링</string>
-</resources>
+    <string name="settings_resonance_local_workspace">Local OpenCode (proot)</string>\n</resources>

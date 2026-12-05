@@ -121,6 +121,7 @@ class ResonanceFeature : Reducer<ResonanceFeature.State, ResonanceFeature.Action
         data class CodeFound(val text: String) : Action
         data object LockHeld : Action
         data object AddManuallyTapped : Action
+        data object LocalWorkspaceTapped : Action
         data object ManualCancelTapped : Action
         data object ManualLinkEdited : Action
         data class ManualMethodTapped(val method: ManualMethod) : Action
@@ -232,6 +233,9 @@ class ResonanceFeature : Reducer<ResonanceFeature.State, ResonanceFeature.Action
             state.copy(isManualOpen = true, manualMethod = ManualMethod.link, manualProblem = null, linkPasted = false),
             Effect.send(Action.Delegate(Request.OpenManual)),
         )
+
+        // Handled by `AppFeature` (resonanceRequests): it starts the on-device workspace.
+        Action.LocalWorkspaceTapped -> Reduced(state)
 
         // Cancel also stops the sheet's own connection.
         Action.ManualCancelTapped -> Reduced(

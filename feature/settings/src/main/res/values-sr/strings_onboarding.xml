@@ -71,4 +71,4 @@
     <string name="settings_resonance_header_add">Додај заглавље</string>
     <string name="settings_resonance_headers_detail">Шаљу се уз сваки захтев, за посреднички сервер као што је Cloudflare Access.</string>
     <string name="settings_resonance_pair">Упари</string>
-</resources>
+    <string name="settings_resonance_local_workspace">Local OpenCode (proot)</string>\n</resources>

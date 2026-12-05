@@ -71,4 +71,4 @@
     <string name="settings_resonance_header_add">हेडर जोड़ें</string>
     <string name="settings_resonance_headers_detail">हर अनुरोध के साथ भेजे जाते हैं, सर्वर के आगे मौजूद Cloudflare Access जैसी प्रॉक्सी के लिए।</string>
     <string name="settings_resonance_pair">पेयर करें</string>
-</resources>
+    <string name="settings_resonance_local_workspace">Local OpenCode (proot)</string>\n</resources>

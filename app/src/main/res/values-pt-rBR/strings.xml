@@ -103,4 +103,10 @@
     <string name="app_server_form_hint_new">Cole o link exibido por `opencode pair --remote` para emparelhar ou use o endereço e a senha do seu servidor OpenCode. O nome de usuário geralmente é opencode.</string>
     <string name="app_server_form_hint_edit_paired">As alterações são salvas quando este servidor se conecta. Como ele foi emparelhado, a senha é um token de sessão; digitalize um novo código de emparelhamento em vez de alterá-la.</string>
     <string name="app_server_form_hint_edit">As alterações são salvas quando este servidor se conecta.</string>
+    <string name="app_local_workspace">Local OpenCode (proot)</string>
+    <string name="app_local_workspace_preparing">Preparing the Linux workspace…</string>
+    <string name="app_local_workspace_starting">Starting OpenCode in the Linux workspace…</string>
+    <string name="app_local_workspace_failed_title">Local OpenCode didn’t start</string>
+    <string name="app_local_workspace_running">OpenCode is running at %1$s</string>
+    <string name="app_local_terminal">Local terminal</string>
 </resources>

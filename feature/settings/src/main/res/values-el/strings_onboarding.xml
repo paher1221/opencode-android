@@ -71,4 +71,4 @@
     <string name="settings_resonance_header_add">Προσθήκη κεφαλίδας</string>
     <string name="settings_resonance_headers_detail">Αποστέλλονται με κάθε αίτημα, για ενδιάμεσο διακομιστή όπως το Cloudflare Access.</string>
     <string name="settings_resonance_pair">Ζευγοποίηση</string>
-</resources>
+    <string name="settings_resonance_local_workspace">Local OpenCode (proot)</string>\n</resources>

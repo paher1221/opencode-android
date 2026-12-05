@@ -103,4 +103,10 @@
     <string name="app_server_form_hint_new">Pentru asociere, lipește linkul afișat de `opencode pair --remote` sau folosește adresa și parola serverului OpenCode. Numele de utilizator este de obicei opencode.</string>
     <string name="app_server_form_hint_edit_paired">Modificările se salvează când serverul se conectează. Acest server a fost asociat, deci parola sa este un token de sesiune; scanează un cod de asociere nou în loc să o schimbi.</string>
     <string name="app_server_form_hint_edit">Modificările se salvează când serverul se conectează.</string>
+    <string name="app_local_workspace">Local OpenCode (proot)</string>
+    <string name="app_local_workspace_preparing">Preparing the Linux workspace…</string>
+    <string name="app_local_workspace_starting">Starting OpenCode in the Linux workspace…</string>
+    <string name="app_local_workspace_failed_title">Local OpenCode didn’t start</string>
+    <string name="app_local_workspace_running">OpenCode is running at %1$s</string>
+    <string name="app_local_terminal">Local terminal</string>
 </resources>

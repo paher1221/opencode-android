@@ -71,4 +71,4 @@
     <string name="settings_resonance_header_add">Tambah header</string>
     <string name="settings_resonance_headers_detail">Dikirim bersama setiap permintaan, untuk proksi di depan server seperti Cloudflare Access.</string>
     <string name="settings_resonance_pair">Pasangkan</string>
-</resources>
+    <string name="settings_resonance_local_workspace">Local OpenCode (proot)</string>\n</resources>

@@ -71,4 +71,4 @@
     <string name="settings_resonance_header_add">បន្ថែមបឋមកថា</string>
     <string name="settings_resonance_headers_detail">ផ្ញើជាមួយគ្រប់សំណើ សម្រាប់ប្រូកស៊ីនៅពីមុខម៉ាស៊ីនមេ ដូចជា Cloudflare Access។</string>
     <string name="settings_resonance_pair">ផ្គូផ្គង</string>
-</resources>
+    <string name="settings_resonance_local_workspace">Local OpenCode (proot)</string>\n</resources>

@@ -72,4 +72,4 @@
     <string name="settings_resonance_header_add">Add Header</string>
     <string name="settings_resonance_headers_detail">Sent with every request, for a proxy in front of the server such as Cloudflare Access.</string>
     <string name="settings_resonance_pair">Pair</string>
-</resources>
+    <string name="settings_resonance_local_workspace">Local OpenCode (proot)</string>\n</resources>

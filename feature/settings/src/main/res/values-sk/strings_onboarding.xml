@@ -71,4 +71,4 @@
     <string name="settings_resonance_header_add">Pridať hlavičku</string>
     <string name="settings_resonance_headers_detail">Odosielajú sa s každou požiadavkou pre proxy pred serverom, napríklad Cloudflare Access.</string>
     <string name="settings_resonance_pair">Spárovať</string>
-</resources>
+    <string name="settings_resonance_local_workspace">Local OpenCode (proot)</string>\n</resources>

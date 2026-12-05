@@ -71,4 +71,4 @@
     <string name="settings_resonance_header_add">Başlıq əlavə et</string>
     <string name="settings_resonance_headers_detail">Cloudflare Access kimi serverin qarşısında işləyən proksi üçün hər sorğu ilə göndərilir.</string>
     <string name="settings_resonance_pair">Cütləşdir</string>
-</resources>
+    <string name="settings_resonance_local_workspace">Local OpenCode (proot)</string>\n</resources>

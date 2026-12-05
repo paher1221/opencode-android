@@ -71,4 +71,4 @@
     <string name="settings_resonance_header_add">ခေါင်းစီးထည့်ပါ</string>
     <string name="settings_resonance_headers_detail">ဆာဗာရှေ့ရှိ Cloudflare Access ကဲ့သို့သော ပရောက်စီအတွက် တောင်းဆိုချက်တိုင်းနှင့်အတူ ပို့ပါသည်။</string>
     <string name="settings_resonance_pair">တွဲချိတ်ခြင်း</string>
-</resources>
+    <string name="settings_resonance_local_workspace">Local OpenCode (proot)</string>\n</resources>

@@ -71,4 +71,4 @@
     <string name="settings_resonance_header_add">Header hinzufügen</string>
     <string name="settings_resonance_headers_detail">Werden bei jeder Anfrage mitgesendet, für einen vorgeschalteten Proxy wie Cloudflare Access.</string>
     <string name="settings_resonance_pair">Koppeln</string>
-</resources>
+    <string name="settings_resonance_local_workspace">Local OpenCode (proot)</string>\n</resources>

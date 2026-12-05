@@ -71,4 +71,4 @@
     <string name="settings_resonance_header_add">Shto kryefushë</string>
     <string name="settings_resonance_headers_detail">Dërgohen me çdo kërkesë, për një ndërmjetës përpara serverit, si Cloudflare Access.</string>
     <string name="settings_resonance_pair">Çifto</string>
-</resources>
+    <string name="settings_resonance_local_workspace">Local OpenCode (proot)</string>\n</resources>

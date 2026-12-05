@@ -71,4 +71,4 @@
     <string name="settings_resonance_header_add">Pievienot galveni</string>
     <string name="settings_resonance_headers_detail">Tiek sūtītas ar katru pieprasījumu starpniekserverim, piemēram, Cloudflare Access, kas atrodas pirms servera.</string>
     <string name="settings_resonance_pair">Savienot pārī</string>
-</resources>
+    <string name="settings_resonance_local_workspace">Local OpenCode (proot)</string>\n</resources>

@@ -103,4 +103,10 @@
     <string name="app_server_form_hint_new">Для сопряжения вставьте ссылку из вывода `opencode pair --remote` или укажите адрес и пароль вашего сервера OpenCode. Имя пользователя обычно opencode.</string>
     <string name="app_server_form_hint_edit_paired">Изменения сохранятся после подключения к серверу. Этот сервер добавлен через сопряжение, поэтому его пароль — токен сессии. Не меняйте его, а отсканируйте новый код сопряжения.</string>
     <string name="app_server_form_hint_edit">Изменения сохранятся после подключения к серверу.</string>
+    <string name="app_local_workspace">Local OpenCode (proot)</string>
+    <string name="app_local_workspace_preparing">Preparing the Linux workspace…</string>
+    <string name="app_local_workspace_starting">Starting OpenCode in the Linux workspace…</string>
+    <string name="app_local_workspace_failed_title">Local OpenCode didn’t start</string>
+    <string name="app_local_workspace_running">OpenCode is running at %1$s</string>
+    <string name="app_local_terminal">Local terminal</string>
 </resources>

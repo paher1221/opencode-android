@@ -103,4 +103,10 @@
     <string name="app_server_form_hint_new">Plak de link die `opencode pair --remote` toont om te koppelen, of gebruik het adres en wachtwoord van je OpenCode-server. De gebruikersnaam is meestal opencode.</string>
     <string name="app_server_form_hint_edit_paired">Wijzigingen worden opgeslagen zodra deze server verbinding maakt. Deze server is gekoppeld, dus het wachtwoord is een sessietoken. Scan een nieuwe koppelcode in plaats van het te wijzigen.</string>
     <string name="app_server_form_hint_edit">Wijzigingen worden opgeslagen zodra deze server verbinding maakt.</string>
+    <string name="app_local_workspace">Local OpenCode (proot)</string>
+    <string name="app_local_workspace_preparing">Preparing the Linux workspace…</string>
+    <string name="app_local_workspace_starting">Starting OpenCode in the Linux workspace…</string>
+    <string name="app_local_workspace_failed_title">Local OpenCode didn’t start</string>
+    <string name="app_local_workspace_running">OpenCode is running at %1$s</string>
+    <string name="app_local_terminal">Local terminal</string>
 </resources>

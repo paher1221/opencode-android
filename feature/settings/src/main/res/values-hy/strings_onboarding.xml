@@ -71,4 +71,4 @@
     <string name="settings_resonance_header_add">Ավելացնել վերնագիր</string>
     <string name="settings_resonance_headers_detail">Ուղարկվում են ամեն հարցման հետ՝ սերվերի առջև գործող միջնորդի համար, օրինակ՝ Cloudflare Access։</string>
     <string name="settings_resonance_pair">Զուգակցել</string>
-</resources>
+    <string name="settings_resonance_local_workspace">Local OpenCode (proot)</string>\n</resources>

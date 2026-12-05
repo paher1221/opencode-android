@@ -103,4 +103,10 @@
     <string name="app_server_form_hint_new">ཆ་སྒྲིག་འབད་ནི་ལུ་ `opencode pair --remote` གིས་སྟོན་མི་འབྲེལ་མཐུད་སྦྱར་ ཡང་ན་ ཁྱོད་ཀྱི་ OpenCode སར་བར་གྱི་ཁ་བྱང་དང་ཆོག་ཡིག་ལག་ལེན་འཐབ། སྤྱིར་བཏང་ལག་ལེན་པའི་མིང་འདི་ opencode ཨིན།</string>
     <string name="app_server_form_hint_edit_paired">སར་བར་འདི་མཐུདཔ་ད་ བསྒྱུར་བཅོས་ཚུ་སྲུང་བཞག་འོང་། སར་བར་འདི་ཆ་སྒྲིག་འབད་ཡོདཔ་ལས་ དེའི་ཆོག་ཡིག་འདི་ལཱ་ཡུན་གྱི་ངོས་འཛིན་རྟགས་ཨིན། འདི་མ་སོར་བར་ ཆ་སྒྲིག་ཨང་རྟགས་གསརཔ་པར་བཤུས།</string>
     <string name="app_server_form_hint_edit">སར་བར་འདི་མཐུདཔ་ད་ བསྒྱུར་བཅོས་ཚུ་སྲུང་བཞག་འོང་།</string>
+    <string name="app_local_workspace">Local OpenCode (proot)</string>
+    <string name="app_local_workspace_preparing">Preparing the Linux workspace…</string>
+    <string name="app_local_workspace_starting">Starting OpenCode in the Linux workspace…</string>
+    <string name="app_local_workspace_failed_title">Local OpenCode didn’t start</string>
+    <string name="app_local_workspace_running">OpenCode is running at %1$s</string>
+    <string name="app_local_terminal">Local terminal</string>
 </resources>

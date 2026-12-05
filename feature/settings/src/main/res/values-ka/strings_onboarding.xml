@@ -71,4 +71,4 @@
     <string name="settings_resonance_header_add">სათაურის დამატება</string>
     <string name="settings_resonance_headers_detail">იგზავნება ყოველ მოთხოვნასთან ერთად სერვერის წინ მდგომი პროქსისთვის, მაგალითად Cloudflare Access-ისთვის.</string>
     <string name="settings_resonance_pair">დაწყვილება</string>
-</resources>
+    <string name="settings_resonance_local_workspace">Local OpenCode (proot)</string>\n</resources>

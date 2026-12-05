@@ -71,4 +71,4 @@
     <string name="settings_resonance_header_add">Aggiungi intestazione</string>
     <string name="settings_resonance_headers_detail">Inviate con ogni richiesta, per un proxy davanti al server come Cloudflare Access.</string>
     <string name="settings_resonance_pair">Associa</string>
-</resources>
+    <string name="settings_resonance_local_workspace">Local OpenCode (proot)</string>\n</resources>

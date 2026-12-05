@@ -71,4 +71,4 @@
     <string name="settings_resonance_header_add">Sarlavha qo\'shish</string>
     <string name="settings_resonance_headers_detail">Cloudflare Access kabi server oldidagi proksi uchun har bir so\'rov bilan yuboriladi.</string>
     <string name="settings_resonance_pair">Juftlash</string>
-</resources>
+    <string name="settings_resonance_local_workspace">Local OpenCode (proot)</string>\n</resources>

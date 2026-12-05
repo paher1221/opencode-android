@@ -71,4 +71,4 @@
     <string name="settings_resonance_header_add">Legg haus afturat</string>
     <string name="settings_resonance_headers_detail">Verða sendir við hvørjari umbøn til ein millumambætara framman fyri ambætaran, t.d. Cloudflare Access.</string>
     <string name="settings_resonance_pair">Para</string>
-</resources>
+    <string name="settings_resonance_local_workspace">Local OpenCode (proot)</string>\n</resources>

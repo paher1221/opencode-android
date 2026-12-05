@@ -103,4 +103,10 @@
     <string name="app_server_form_hint_new">`opencode pair --remote`가 출력한 링크를 붙여넣어 페어링하거나, OpenCode 서버의 주소와 비밀번호를 입력해 주세요. 사용자 이름은 보통 opencode예요.</string>
     <string name="app_server_form_hint_edit_paired">서버에 연결되면 변경 사항이 저장돼요. 페어링된 서버의 비밀번호는 세션 토큰이므로, 변경하지 말고 새 페어링 코드를 스캔해 주세요.</string>
     <string name="app_server_form_hint_edit">서버에 연결되면 변경 사항이 저장돼요.</string>
+    <string name="app_local_workspace">Local OpenCode (proot)</string>
+    <string name="app_local_workspace_preparing">Preparing the Linux workspace…</string>
+    <string name="app_local_workspace_starting">Starting OpenCode in the Linux workspace…</string>
+    <string name="app_local_workspace_failed_title">Local OpenCode didn’t start</string>
+    <string name="app_local_workspace_running">OpenCode is running at %1$s</string>
+    <string name="app_local_terminal">Local terminal</string>
 </resources>

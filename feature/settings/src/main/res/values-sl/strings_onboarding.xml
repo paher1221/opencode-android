@@ -71,4 +71,4 @@
     <string name="settings_resonance_header_add">Dodaj glavo</string>
     <string name="settings_resonance_headers_detail">Pošljejo se z vsako zahtevo za posredniški strežnik, kot je Cloudflare Access, pred vašim strežnikom.</string>
     <string name="settings_resonance_pair">Seznani</string>
-</resources>
+    <string name="settings_resonance_local_workspace">Local OpenCode (proot)</string>\n</resources>

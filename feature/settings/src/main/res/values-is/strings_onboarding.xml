@@ -71,4 +71,4 @@
     <string name="settings_resonance_header_add">Bæta við haus</string>
     <string name="settings_resonance_headers_detail">Sendir með hverri beiðni, fyrir milliþjón á borð við Cloudflare Access sem er fyrir framan netþjóninn.</string>
     <string name="settings_resonance_pair">Para</string>
-</resources>
+    <string name="settings_resonance_local_workspace">Local OpenCode (proot)</string>\n</resources>

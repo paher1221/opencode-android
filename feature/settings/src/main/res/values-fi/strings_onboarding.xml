@@ -71,4 +71,4 @@
     <string name="settings_resonance_header_add">Lisää otsake</string>
     <string name="settings_resonance_headers_detail">Lähetetään jokaisen pyynnön mukana palvelimen edessä olevalle välityspalvelimelle, kuten Cloudflare Accessille.</string>
     <string name="settings_resonance_pair">Muodosta laitepari</string>
-</resources>
+    <string name="settings_resonance_local_workspace">Local OpenCode (proot)</string>\n</resources>

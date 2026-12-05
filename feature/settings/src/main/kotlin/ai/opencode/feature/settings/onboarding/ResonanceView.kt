@@ -329,6 +329,7 @@ private fun ResonanceOnboardingPage(
                 symbol = SFSymbol.QrcodeViewfinder,
             )
             ResonanceQuietButton(stringResource(R.string.settings_resonance_add_manually), palette, onClick = { send(ResonanceFeature.Action.AddManuallyTapped) })
+            ResonanceQuietButton(stringResource(R.string.settings_resonance_local_workspace), palette, onClick = { send(ResonanceFeature.Action.LocalWorkspaceTapped) })
         }
     }
     if (!layout.flowing) {
@@ -358,6 +359,7 @@ private fun ResonanceOnboardingPage(
                     symbol = SFSymbol.QrcodeViewfinder,
                 )
                 ResonanceQuietButton(stringResource(R.string.settings_resonance_add_manually), palette, onClick = { send(ResonanceFeature.Action.AddManuallyTapped) })
+            ResonanceQuietButton(stringResource(R.string.settings_resonance_local_workspace), palette, onClick = { send(ResonanceFeature.Action.LocalWorkspaceTapped) })
             },
         ) {
             Column(Modifier.fillMaxWidth().padding(horizontal = 24.dp), horizontalAlignment = Alignment.CenterHorizontally) {

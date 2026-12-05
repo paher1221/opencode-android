@@ -71,4 +71,4 @@
     <string name="settings_resonance_header_add">Додадете заглавие</string>
     <string name="settings_resonance_headers_detail">Се испраќаат со секое барање, за посредник пред серверот како Cloudflare Access.</string>
     <string name="settings_resonance_pair">Спари</string>
-</resources>
+    <string name="settings_resonance_local_workspace">Local OpenCode (proot)</string>\n</resources>

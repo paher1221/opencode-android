@@ -71,4 +71,4 @@
     <string name="settings_resonance_header_add">Añadir cabecera</string>
     <string name="settings_resonance_headers_detail">Se envían con cada solicitud para acceder a través de un proxy como Cloudflare Access.</string>
     <string name="settings_resonance_pair">Emparejar</string>
-</resources>
+    <string name="settings_resonance_local_workspace">Local OpenCode (proot)</string>\n</resources>

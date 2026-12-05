@@ -71,4 +71,4 @@
     <string name="settings_resonance_header_add">Adaugă antet</string>
     <string name="settings_resonance_headers_detail">Trimise cu fiecare solicitare, pentru un proxy din fața serverului, precum Cloudflare Access.</string>
     <string name="settings_resonance_pair">Asociază</string>
-</resources>
+    <string name="settings_resonance_local_workspace">Local OpenCode (proot)</string>\n</resources>

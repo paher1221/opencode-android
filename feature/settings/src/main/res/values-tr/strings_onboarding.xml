@@ -71,4 +71,4 @@
     <string name="settings_resonance_header_add">Başlık ekle</string>
     <string name="settings_resonance_headers_detail">Cloudflare Access gibi sunucunun önündeki bir proxy için her istekte gönderilir.</string>
     <string name="settings_resonance_pair">Eşleştir</string>
-</resources>
+    <string name="settings_resonance_local_workspace">Local OpenCode (proot)</string>\n</resources>

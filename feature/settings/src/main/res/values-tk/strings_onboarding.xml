@@ -71,4 +71,4 @@
     <string name="settings_resonance_header_add">Sözbaşy goş</string>
     <string name="settings_resonance_headers_detail">Cloudflare Access ýaly serweriň öňündäki proksi üçin her sorag bilen iberilýär.</string>
     <string name="settings_resonance_pair">Jübütleşdir</string>
-</resources>
+    <string name="settings_resonance_local_workspace">Local OpenCode (proot)</string>\n</resources>

@@ -71,4 +71,4 @@
     <string name="settings_resonance_header_add">Legg til HTTP-hode</string>
     <string name="settings_resonance_headers_detail">Sendes med hver forespørsel, for en proxy foran serveren, som Cloudflare Access.</string>
     <string name="settings_resonance_pair">Koble sammen</string>
-</resources>
+    <string name="settings_resonance_local_workspace">Local OpenCode (proot)</string>\n</resources>

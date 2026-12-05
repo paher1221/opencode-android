@@ -71,4 +71,4 @@
     <string name="settings_resonance_header_add">Fejléc hozzáadása</string>
     <string name="settings_resonance_headers_detail">Minden kéréssel elküldve a kiszolgáló előtti proxynak, például a Cloudflare Accessnek.</string>
     <string name="settings_resonance_pair">Párosítás</string>
-</resources>
+    <string name="settings_resonance_local_workspace">Local OpenCode (proot)</string>\n</resources>

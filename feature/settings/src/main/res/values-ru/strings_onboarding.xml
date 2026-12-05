@@ -71,4 +71,4 @@
     <string name="settings_resonance_header_add">Добавить заголовок</string>
     <string name="settings_resonance_headers_detail">Отправляются с каждым запросом для прокси перед сервером, например Cloudflare Access.</string>
     <string name="settings_resonance_pair">Создать пару</string>
-</resources>
+    <string name="settings_resonance_local_workspace">Local OpenCode (proot)</string>\n</resources>

@@ -71,4 +71,4 @@
     <string name="settings_resonance_header_add">เพิ่มส่วนหัว</string>
     <string name="settings_resonance_headers_detail">ส่งไปกับทุกคำขอ สำหรับพร็อกซีที่อยู่หน้าเซิร์ฟเวอร์ เช่น Cloudflare Access</string>
     <string name="settings_resonance_pair">จับคู่</string>
-</resources>
+    <string name="settings_resonance_local_workspace">Local OpenCode (proot)</string>\n</resources>

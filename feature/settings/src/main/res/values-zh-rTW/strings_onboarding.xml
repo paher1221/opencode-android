@@ -71,4 +71,4 @@
     <string name="settings_resonance_header_add">新增標頭</string>
     <string name="settings_resonance_headers_detail">隨每個要求傳送，供伺服器前端的代理服務（如 Cloudflare Access）使用。</string>
     <string name="settings_resonance_pair">配對</string>
-</resources>
+    <string name="settings_resonance_local_workspace">Local OpenCode (proot)</string>\n</resources>

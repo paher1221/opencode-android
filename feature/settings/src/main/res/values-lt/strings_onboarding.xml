@@ -71,4 +71,4 @@
     <string name="settings_resonance_header_add">Pridėti antraštę</string>
     <string name="settings_resonance_headers_detail">Siunčiamos su kiekviena užklausa tarpiniam serveriui, pvz., Cloudflare Access.</string>
     <string name="settings_resonance_pair">Susieti</string>
-</resources>
+    <string name="settings_resonance_local_workspace">Local OpenCode (proot)</string>\n</resources>

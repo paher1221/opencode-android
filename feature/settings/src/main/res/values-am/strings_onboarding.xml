@@ -71,4 +71,4 @@
     <string name="settings_resonance_header_add">ራስጌ አክል</string>
     <string name="settings_resonance_headers_detail">እንደ Cloudflare Access ላለ የአገልጋይ መካከለኛ አገልጋይ፣ ከእያንዳንዱ ጥያቄ ጋር ይላካሉ።</string>
     <string name="settings_resonance_pair">ማጣመር</string>
-</resources>
+    <string name="settings_resonance_local_workspace">Local OpenCode (proot)</string>\n</resources>

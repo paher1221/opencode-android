@@ -71,4 +71,4 @@
     <string name="settings_resonance_header_add">添加请求头</string>
     <string name="settings_resonance_headers_detail">随每次请求发送，供服务器前端的代理（如 Cloudflare Access）使用。</string>
     <string name="settings_resonance_pair">配对</string>
-</resources>
+    <string name="settings_resonance_local_workspace">Local OpenCode (proot)</string>\n</resources>

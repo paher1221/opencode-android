@@ -71,4 +71,4 @@
     <string name="settings_resonance_header_add">མགོ་ཡིག་ཁ་སྐོང་འབད།</string>
     <string name="settings_resonance_headers_detail">སར་བར་གྱི་གདོང་ཁར་ཡོད་པའི་ Cloudflare Access བཟུམ་གྱི་པོརོག་སི་ལུ་ ཞུ་བ་རེ་རེ་དང་གཅིག་ཁར་གཏངམ་ཨིན།</string>
     <string name="settings_resonance_pair">ཆ་སྒྲིག</string>
-</resources>
+    <string name="settings_resonance_local_workspace">Local OpenCode (proot)</string>\n</resources>

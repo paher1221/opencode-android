@@ -71,4 +71,4 @@
     <string name="settings_resonance_header_add">ເພີ່ມສ່ວນຫົວ</string>
     <string name="settings_resonance_headers_detail">ສົ່ງໄປກັບທຸກຄຳຂໍ ສຳລັບພຣັອກຊີທີ່ຢູ່ໜ້າເຊີບເວີ ເຊັ່ນ Cloudflare Access.</string>
     <string name="settings_resonance_pair">ຈັບຄູ່</string>
-</resources>
+    <string name="settings_resonance_local_workspace">Local OpenCode (proot)</string>\n</resources>

@@ -71,4 +71,4 @@
     <string name="settings_resonance_header_add">Dodaj nagłówek</string>
     <string name="settings_resonance_headers_detail">Wysyłane z każdym żądaniem do serwera proxy, np. Cloudflare Access, pośredniczącego w połączeniu.</string>
     <string name="settings_resonance_pair">Sparuj</string>
-</resources>
+    <string name="settings_resonance_local_workspace">Local OpenCode (proot)</string>\n</resources>

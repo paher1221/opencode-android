@@ -71,4 +71,4 @@
     <string name="settings_resonance_header_add">Thêm tiêu đề</string>
     <string name="settings_resonance_headers_detail">Được gửi kèm mọi yêu cầu, dành cho proxy đứng trước máy chủ như Cloudflare Access.</string>
     <string name="settings_resonance_pair">Ghép cặp</string>
-</resources>
+    <string name="settings_resonance_local_workspace">Local OpenCode (proot)</string>\n</resources>
