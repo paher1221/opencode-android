@@ -1,11 +1,10 @@
-# Builds a debug APK of this fork with the on-device proot workspace baked in:
-# a Debian arm64 rootfs (with `opencode` inside) as assets, and proot in jniLibs.
+# Builds a debug APK of this fork with the on-device proot workspace: proot in jniLibs.
 #
-# Nothing here needs a repository secret. Both inputs come from public sources:
-#   rootfs + opencode  ->  debian:bookworm-slim (arm64) via Docker, opencode-linux-arm64 from npm
-#   proot, libtalloc, libandroid-shmem  ->  the Termux apt pool (packages.termux.dev)
+# The Linux system is NOT built here: like RikkaHub's workspace, the app downloads Ubuntu's
+# arm64 base image and the opencode binary from npm on first use (ProotEnvironment). That keeps
+# the APK small and this workflow free of the Docker rootfs build.
 #
-# The CI in ci.yml stays as it is; this workflow only builds the proot variant.
+# proot, libtalloc, libandroid-shmem come from the Termux apt pool (packages.termux.dev).
 name: Build APK (proot workspace)
 
 on:
@@ -30,8 +29,6 @@ jobs:
   build:
     runs-on: ubuntu-latest
     timeout-minutes: 120
-    env:
-      OPENCODE_VERSION: "1.19.6"
     steps:
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
         with:
@@ -107,36 +104,6 @@ jobs:
           patchelf --set-rpath '$ORIGIN' "$OUT/libproot.so"
           readelf -d "$OUT/libproot.so" | grep -E 'NEEDED|RPATH|RUNPATH'
           ls -l "$OUT"
-
-      # The guest needs glibc: opencode's linux-arm64 build is a dynamically linked aarch64 ELF.
-      # That rules out Alpine/musl, so the rootfs is Debian bookworm.
-      - name: Build the Debian arm64 rootfs with opencode inside
-        run: |
-          set -euo pipefail
-          docker run --privileged --rm tonistiigi/binfmt --install arm64
-          docker run --name oc-rootfs --platform linux/arm64 -e OC="$OPENCODE_VERSION" \
-            debian:bookworm-slim bash -ec '
-              apt-get update
-              apt-get install -y --no-install-recommends git ripgrep ca-certificates curl procps bash
-              rm -rf /var/lib/apt/lists/* /var/tmp/*
-              curl -fsSL -o /tmp/oc.tgz "https://registry.npmjs.org/opencode-linux-arm64/-/opencode-linux-arm64-${OC}.tgz"
-              tar xzf /tmp/oc.tgz -C /tmp
-              install -D -m 0755 /tmp/package/bin/opencode /usr/local/bin/opencode
-              /usr/local/bin/opencode --version > /etc/opencode-version 2>/dev/null || true
-              rm -rf /tmp/*
-            '
-          docker export oc-rootfs -o "$RUNNER_TEMP/rootfs.tar"
-          docker rm oc-rootfs
-          ls -lh "$RUNNER_TEMP/rootfs.tar"
-
-      - name: Pack the workspace payload (assets/workspace/rootfs.tar.gz)
-        run: |
-          set -euo pipefail
-          sudo scripts/pack-workspace-assets.sh \
-            --rootfs "$RUNNER_TEMP/rootfs.tar" \
-            --opencode "$OPENCODE_VERSION"
-          sudo chown -R "$(id -u):$(id -g)" workspace/src/main/assets
-          ls -lh workspace/src/main/assets/workspace/
 
       - name: Install the NDK and CMake for the optional PTY bridge
         if: ${{ github.event_name == 'workflow_dispatch' && inputs.pty_native }}

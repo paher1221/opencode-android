@@ -9,7 +9,6 @@ plugins {
 //    file in the app's writable data directory, but the native library directory is executable, so
 //    `libproot.so` and friends must land there. `useLegacyPackaging` forces them out of the APK
 //    onto disk, which is what makes exec work.
-//  - the rootfs tarball, as an asset, unpacked on first launch (see ProotEnvironment).
 android {
     namespace = "ai.opencode.workspace"
     defaultConfig {
@@ -18,10 +17,6 @@ android {
     }
     packaging {
         jniLibs { useLegacyPackaging = true }
-    }
-    androidResources {
-        // rootfs.tar.gz is already compressed; compressing it again only slows first launch down.
-        noCompress += "gz"
     }
 }
 
