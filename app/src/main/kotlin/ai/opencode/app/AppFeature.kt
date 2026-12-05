@@ -614,9 +614,11 @@ class AppFeature : Reducer<AppFeature.State, AppFeature.Action> {
             if (dependency(ExperimentalFeatures).isEnabled(ExperimentalFeature.soundEffects)) dependency(SoundEffectsClient).prepare()
             // Restored home owns revalidation; never replace its cached list with setup.
             val saved = state.savedServer.value
-            if (state.connection != State.Connection.Idle || state.home != null) Reduced(state)
-            // A server this phone hosts isn't there until it is started: restart it with the app.
-            else if (saved != null && saved.isOnDevice) startLocalWorkspace(state.load(saved))
+            // A server this phone hosts isn't there until it is started: restart it with the app,
+            // even over a restored Home — whose reconnection then finds the server answering. A
+            // remote server needs no start, so the restored Home keeps owning its revalidation.
+            if (saved != null && saved.isOnDevice) startLocalWorkspace(state.load(saved))
+            else if (state.connection != State.Connection.Idle || state.home != null) Reduced(state)
             else if (saved != null) connect(state.load(saved))
             // With no last-used server, wait for a scan or an explicit selection.
             else Reduced(state)
